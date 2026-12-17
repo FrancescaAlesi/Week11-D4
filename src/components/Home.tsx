@@ -17,7 +17,7 @@ const Home = () => {
         try{
             const url = query 
                 ? `${API_URL}?search=${encodeURIComponent(query)}`
-                : `${API_URL}?limit=12}`
+                : `${API_URL}?limit=12`
             const response = await fetch(url)
             if (!response.ok) throw new Error('Errore nel caricamento delle notizie')
             const data: ArticlesResponse = await response.json()
